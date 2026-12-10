@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>On the Future of Work - CoCheck</title>
+<meta name="description" content="There’s no denying that AI outclasses us on an increasing number of things.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:site_name" content="CoCheck">
+<meta property="og:type" content="article">
+<meta property="og:title" content="On the Future of Work - CoCheck">
+<meta property="og:description" content="There’s no denying that AI outclasses us on an increasing number of things.">
+<meta property="og:url" content="https://cocheck.ai/essays/3-on-the-future-of-work.html">
+<meta property="og:image" content="https://cocheck.ai/assets/icon-180.png">
+<meta property="og:image:width" content="180">
+<meta property="og:image:height" content="180">
+<meta property="og:image:alt" content="CoCheck icon">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="On the Future of Work - CoCheck">
+<meta name="twitter:description" content="There’s no denying that AI outclasses us on an increasing number of things.">
+<meta name="twitter:image" content="https://cocheck.ai/assets/icon-180.png">
+<link rel="canonical" href="https://cocheck.ai/essays/3-on-the-future-of-work.html">
+<link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+<link rel="icon" type="image/png" sizes="180x180" href="../assets/icon-180.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<style>
+:root{
+  color-scheme:light dark;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI Variable","Segoe UI",system-ui,sans-serif;
+  --serif:ui-serif,"New York",Charter,"Iowan Old Style",Georgia,serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  /* four sizes: small 14, body 16, heading 20, display 48 */
+  --fs-sm:14px; --fs-md:16px; --fs-lg:20px; --fs-xl:48px;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:64px; --s7:96px;
+  --r-sm:4px; --r:8px; --r-lg:12px;
+  --canvas:#f4f5f7; --surface:#fff; --well:#e6e8ec;
+  --ink:#16181d; --ink-2:#5b616c; --ink-3:#6b717b; --hairline:rgba(22,24,29,.1); --shade:#10121a;
+  --before:#2f6bd8; --after:#cc2f76; --pass:#1e7b45; --navy:#1c2740;
+  --sel-a:12%;
+}
+@media (prefers-color-scheme:dark){:root{
+  --canvas:#1c1d20; --surface:#26272b; --well:#2e3034;
+  --ink:#ecedef; --ink-2:#a2a7b0; --ink-3:#8e939c; --hairline:rgba(255,255,255,.08); --shade:#000;
+  --before:#5b93f5; --after:#f2639f; --pass:#3fb56e; --sel-a:20%;
+}}
+:root{
+  --before-tint:color-mix(in srgb,var(--before) 10%,var(--surface));
+  --before-wash:color-mix(in srgb,var(--before) 30%,var(--surface));
+  --after-tint:color-mix(in srgb,var(--after) 8%,var(--surface));
+  --after-wash:color-mix(in srgb,var(--after) 30%,var(--surface));
+  --shadow-1:0 1px 2px color-mix(in srgb,var(--shade) 7%,transparent);
+  --shadow-pop:0 16px 32px -16px color-mix(in srgb,var(--shade) 28%,transparent),0 0 0 1px var(--hairline);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:var(--fs-md)/1.6 var(--font);color:var(--ink);background:var(--canvas)}
+::selection{background:color-mix(in srgb,var(--before) var(--sel-a),transparent)}
+a{color:var(--before);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--before);outline-offset:2px;border-radius:var(--r-sm)}
+img{max-width:100%}
+/* one container: header, main, sidebar and footer share its edges */
+.wrap{max-width:1160px;margin:0 auto;padding:0 var(--s4)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 var(--s3);padding:var(--s1) var(--s2);background:var(--navy);color:#dfe8f3;font-size:var(--fs-sm);line-height:24px}
+.bar a{color:#fff;font-weight:500;text-underline-offset:3px}
+header.site{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);height:80px}
+.brand{display:inline-flex;align-items:center;gap:var(--s1);text-decoration:none}
+.brand .wm{height:32px;width:auto;display:block;margin-left:-4px}
+nav{display:flex;gap:var(--s3)}
+nav a[aria-current]{color:var(--ink);font-weight:600}
+nav{font-size:var(--fs-sm)}
+nav a{color:var(--ink-2);text-decoration:none}nav a:hover{color:var(--ink);text-decoration:underline}
+/* grid: main | sidebar */
+.shell{display:grid;grid-template-columns:minmax(0,1fr) 312px;padding-top:var(--s4);min-height:calc(100vh - 240px)}
+.shell.solo{grid-template-columns:minmax(0,1fr)}
+.main{min-width:0;padding-right:var(--s4)}
+.solo .main{padding-right:0}
+/* type */
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;color:var(--ink);margin:0}
+h1{font-size:var(--fs-xl);line-height:1.08;letter-spacing:-.025em;text-wrap:balance;max-width:16em}
+h2{font-size:var(--fs-lg);line-height:1.3}
+h3,h4,h5,h6{font-size:var(--fs-md);line-height:1.4;font-weight:600;margin:var(--s3) 0 var(--s1)}
+p,ul,ol,blockquote,pre{margin:0 0 var(--s2)}
+ul,ol{padding-left:var(--s3)}
+.quiet,.meta{color:var(--ink-2);font-size:var(--fs-sm);line-height:1.5}
+blockquote{padding:0 0 0 var(--s2);border-left:3px solid var(--before-wash);color:var(--ink-2)}
+blockquote>:last-child{margin-bottom:0}
+code{font:var(--fs-sm)/1.5 var(--mono);background:var(--well);padding:1px 6px;border-radius:var(--r-sm)}
+pre{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r);box-shadow:var(--shadow-1);padding:var(--s2);overflow-x:auto}
+pre code{background:none;padding:0}
+.lede{font-size:var(--fs-lg);line-height:1.5;color:var(--ink-2);margin:var(--s2) 0 var(--s4);max-width:34em}
+/* sections: one gap, no dividers */
+.hero{padding-bottom:var(--s6)}
+.band{padding-bottom:var(--s6)}
+.band h2{margin-bottom:var(--s3)}
+.hero>*:last-child,.band>*:last-child{margin-bottom:0}
+/* reel */
+.reel{margin:0 0 var(--s4)}
+.reel video{display:block;width:100%;height:auto;border:1px solid var(--hairline);border-radius:var(--r);box-shadow:var(--shadow-1);background:var(--surface)}
+/* install */
+.cmd .cm{color:var(--ink-3);white-space:pre-wrap;overflow-wrap:anywhere}
+.install{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:0 0 var(--s4)}
+.cmd{position:relative;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r);box-shadow:var(--shadow-1);padding:var(--s2);min-width:0}
+.cmd .quiet{display:block;margin-bottom:var(--s1)}
+.cmd code{display:block;background:none;padding:0;white-space:pre;overflow-x:auto;padding-right:72px}
+.install-notes{color:var(--ink-2);font-size:var(--fs-sm);line-height:1.6;max-width:44em;margin:0 0 var(--s4)}
+.install-notes p{margin:0 0 var(--s1)}
+.install-notes p:last-child{margin:0}
+.copy{position:absolute;right:var(--s1);top:var(--s1);font:500 var(--fs-sm)/1 var(--font);color:var(--ink);background:var(--canvas);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:8px 12px;cursor:pointer}
+.copy:hover{background:var(--well)}
+.copy.done{color:var(--pass)}
+/* how it works */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);counter-reset:s}
+.steps li{position:relative;padding-top:var(--s3);border-top:2px solid var(--hairline);counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;top:-13px;left:0;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:var(--fs-sm);font-weight:600;line-height:24px;text-align:center}
+.steps li:first-child{border-top-color:var(--before)}
+.steps li:last-child{border-top-color:var(--after)}
+.steps b{display:block;margin-bottom:var(--s1)}
+.steps p{margin:0;color:var(--ink-2);font-size:var(--fs-sm);line-height:1.6}
+/* sidebar: page background, one rule, top-aligned with the headline */
+.side{border-left:1px solid var(--hairline);padding-left:var(--s4)}
+.side-in{position:sticky;top:var(--s3);max-height:calc(100vh - 48px);overflow-y:auto;margin:0 0 0 calc(-1 * var(--s1));padding:0 0 0 var(--s1)}
+.side h2{margin:2px 0 var(--s2);padding-left:var(--s1)}
+.side-list{list-style:none;margin:0;padding:0}
+.side-list li{position:relative;border-radius:var(--r)}
+.side-list li a{display:block;padding:var(--s1);text-decoration:none;color:inherit;border-radius:var(--r)}
+.side-list li:hover{background:var(--well)}
+.side-list .t{display:block;font-family:var(--serif);font-size:var(--fs-md);font-weight:600;line-height:1.35;color:var(--ink)}
+.side-list .quiet{display:block;margin-top:4px}
+.side-list li.current .t{color:var(--after)}
+.side-list li.current::before{content:"";position:absolute;left:-41px;top:var(--s1);bottom:var(--s1);width:2px;background:var(--after)}
+/* essays */
+.list{list-style:none;padding:0;margin:var(--s3) 0 0;border-top:1px solid var(--hairline)}
+.list li{border-bottom:1px solid var(--hairline);padding:var(--s2) 0}
+.list a{font-family:var(--serif);font-size:var(--fs-lg);font-weight:600;line-height:1.3;color:var(--ink);text-decoration:none}
+.list a:hover{color:var(--before);text-decoration:underline}
+.list .quiet{display:block;margin-top:4px}
+article{max-width:40rem;padding-bottom:var(--s6)}
+article h1{font-size:var(--fs-xl);margin-bottom:var(--s1)}
+article .meta{margin-bottom:var(--s4)}
+article p,article li{font-family:var(--serif);font-size:var(--fs-lg);line-height:1.7}
+article p.meta{font-family:var(--font);font-size:var(--fs-sm)}
+.fn-ref{font-family:var(--font);font-size:.6em;line-height:0;vertical-align:super;margin-left:1px}
+.fn-ref a{text-decoration:none;padding:0 2px;border-radius:var(--r-sm)}
+.fn-ref a:hover{text-decoration:underline}
+:target{scroll-margin-top:var(--s4)}
+.fn-ref a:target,.footnotes li:target{background:var(--before-tint)}
+.footnotes{margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--hairline);color:var(--ink-2)}
+.footnotes ol{margin:0;padding-left:var(--s3)}
+.footnotes li{font-family:var(--serif);font-size:var(--fs-md);line-height:1.6;margin:0 0 var(--s1);border-radius:var(--r-sm)}
+article .footnotes li p,article .footnotes li{font-size:var(--fs-md);line-height:1.6}
+.footnotes li p{margin:0 0 var(--s1)}
+.footnotes li p:last-child{margin-bottom:0}
+.footnotes li::marker{font-family:var(--font);font-size:var(--fs-sm);color:var(--ink-3)}
+.fn-back{text-decoration:none;font-family:var(--font)}
+footer{border-top:1px solid var(--hairline);color:var(--ink-2);font-size:var(--fs-sm)}
+footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;align-items:center;height:80px}
+@media (max-width:900px){
+  .shell{grid-template-columns:minmax(0,1fr);min-height:0}
+  .main{padding-right:0}
+  .side{border-left:0;border-top:1px solid var(--hairline);padding:var(--s4) 0 var(--s6)}
+  .side-in{position:static;max-height:none}
+  .side-list li.current::before{left:-24px}
+  .steps{grid-template-columns:minmax(0,1fr);gap:var(--s5)}
+  h1{font-size:40px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 var(--s2)}
+  .install{grid-template-columns:minmax(0,1fr)}
+  .brand .wm{height:28px}
+  article h1{font-size:36px}
+}
+</style>
+</head>
+<body>
+<div class="bar" id="banner"><a id="rel" href="https://github.com/cocheck-ai/cocheck/releases">CoCheck on GitHub</a></div>
+<div class="wrap"><header class="site"><a class="brand" href="../index.html" aria-label="CoCheck home"><picture><source srcset="../assets/wordmark-dark.png" media="(prefers-color-scheme: dark)"><img class="wm" src="../assets/wordmark-light.png" width="112" height="30" alt="CoCheck"></picture></a><nav><a href="../index.html">Home</a><a href="../essays/index.html" aria-current="true">Essays</a><a href="https://github.com/cocheck-ai/cocheck">GitHub</a></nav></header>
+<div class="shell"><main class="main"><article><h1>On the Future of Work</h1>
+<p class="meta"><time datetime="2026-12-10">December 10, 2026</time></p>
+<p>There’s no denying that AI outclasses us on an increasing number of things. To be clear, we’re talking about models built by some of the brightest humans that have ever lived, trained on the collective work of a decent chunk of humanity, with infinitely more memory than us, not to mention capabilities that improve with every new generation. In some sense, their accomplishments aren’t too surprising. Still, compare the world a decade ago to today. Everything has changed. We just need to figure out how, if AI is as impressive as it’s proclaimed to be, we can start reaping the benefits.</p>
+<p>Let’s begin with a detour through history. Namely, let’s look at electrification and the age of the computer. There’s an interesting phenomenon that plays out for both. The technologies are created, but the productivity gains only show up years, if not decades, later. You would think something as revolutionary as the computer would lead to an immediate surge in output. It doesn’t. The numbers bear this out. As of mid-2026, <a href="https://www.gallup.com/workplace/712736/organizational-adoption-jumps-six-points.aspx">just over half of American workers</a> used AI on the job at least a few times a year, but only about one in seven used it daily. And in a fall 2025 survey, <a href="https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/">just 2% said</a> most or all of their work was done with AI. That’s because a revolutionary new technology rarely snaps right into place. First, you need to adapt your processes to make use of the new technology. Then, you have to train people to crystallize those improvements.</p>
+<p>Now, when it comes to adapting processes, there’s evidence that AI can be a drop-in replacement, at least on the generation side. AI can already code. Where it once struggled with basic addition, it can now solve unbelievably abstract open math problems. It’s getting better at visual design, and, of course, has no trouble generating endless text. Certainly, people are aware of what AI, and agents more broadly, can do. However, AI productivity won’t take off until people realize two things: AI can do far more than chat, and it still can’t be trusted to make the right call. As these technologies become increasingly commercialized, and the barrier to deep, autonomous workflows continues to collapse, we’ll increasingly see work handed off to agents and decisions left in the hands of humans. In other words (and to reaffirm what I’ve been saying the whole time), AI can already <em>generate</em> things fine. That’s not the problem. We need people to verify the output, test the quality, and ultimately stand by the decisions.</p>
+<p>So what’s holding us back? I began these essays with a simple proposition: work = generation + validation. Let’s take another history detour (sorry, I’m a history buff) and compare the Industrial and AI revolutions. In the Industrial Revolution, an inventor wanted a machine that could make something: a garment, a tool, a vehicle. They tinkered and built until they had a machine that could create something autonomously. And the inventor could evaluate their product easily. Either the output worked or it didn’t. The shirt held together, or it frayed quickly. The hammer rang true, or shattered on the first impact. The Industrial Revolution was mostly about automating physical workflows. For the most part, the inventors could hand the evaluation bit of the validation phase to physics. The inventor, and later the factory owner, mostly handled the attestation: they chose what a good shirt or hammer looked like and stamped their name on it.</p>
+<p>To put it another way: recall the tradeoff between truth and taste. It might be the sexiest-looking hammer you’ve ever seen, but if physics says it sucks, it sucks. Creating a reliable machine was difficult but once you had that machine, you could assess its worthiness instantaneously. Now contrast that to AI. Very capable of learning. Multifaceted, intelligent, and dynamic in its approaches. Improving by the day. But trustworthy?</p>
+<p>That’s not to say there aren’t places that show great promise. Software engineering tops the list here. Think about why for a minute. AI can write working code. More importantly, however, it can write more code to <em>check</em> its work. Code provides definite results. As an extension, math provides definite results, so any field that can quantify its results seems an easy target for AI. That seems a likely reason tech has <a href="https://www.challengergray.com/?p=28706">led every other industry</a> in announced job cuts this year, with plenty of “early retirement” programs on top. It’s also why AI technologies have made breakthroughs in advanced mathematics and biomolecular engineering but still struggle to write a normal-sounding 9th grade essay. For the most part, nobody cares how a piece of code was written, so long as it does what it’s supposed to.<sup class="fn-ref"><a href="#fn-1" id="fnref-1" role="doc-noteref" aria-label="Footnote 1">1</a></sup> The standard <em>is</em> the output. And even with that advantage, being good at evaluation is not still enough. In all of these cases, a human has to be present, whether to launch a new product or publish a new result. Someone has to check that those test cases the AI writes against itself are <em>actually good tests.</em> Someone needs to be accountable.</p>
+<p>Now imagine the near future. Everyday people begin to use agents. Agents increasingly take over the reins. Agents begin to encroach on decisions, if not make them outright. What happens when an agent makes the wrong decision? Will we slap some handcuffs on ’em and toss ’em into cyber prison? No! We’ll hold the person overseeing the agent accountable, not the agent! Productivity no longer requires a better model. It requires better collaboration.</p>
+<p>Hence, we enter the ‘Human-in-the-Loop’ economy, where AI agents will increasingly take over all generation and humans will be left in charge of validation (specifically, attestation). I propose that the next ten years will see this paradigm expand to all sectors of the economy, from white collar to blue collar to every color collar in between. Until we stop caring about who makes decisions, we’ll need someone to hold accountable. Notice that reliability alone won’t change this. Reliability makes evaluation cheap. It doesn’t make anyone accountable. An AI with a 0% error rate would still need someone willing to say “the buck stops here.”</p>
+<p>I’m not just talking about societal expectations, by the way. Laws and regulations will almost certainly require someone to make themselves responsible.<sup class="fn-ref"><a href="#fn-2" id="fnref-2" role="doc-noteref" aria-label="Footnote 2">2</a></sup> This seems to me something that will occur regardless of whether the general public demands it or not. At the time of writing, the public’s focus seems to be on data centers. Just wait until we have an AI do something truly monstrous, like accidentally collapse a cell network or administer the wrong prescription to a patient. In fact, as I write this, Microsoft servers, FAA communications, payment services, and secure communication networks are suffering from unknown problems around the world, with many rumors suggesting a lack of human oversight and an overreliance on automation being at fault (or darker rumors of outright semi-autonomous cyber-warfare). Only time will tell if any of these theories are accurate, but it’s an ominous foreshadowing nonetheless.</p>
+<p>You could argue companies already solve this: we sue the corporation, not the person. But nobody blames a Delaware C-Corp (or whatever the legal structure is) for Enron’s fraud. They blame Ken Lay and Jeff Skilling. Sure, plenty of people at plenty of failed firms walk away with golden parachutes. We fail to hold people accountable all the time. But not always, and that possibility is enough to keep most people careful. With AI, there’s no possibility at all.</p>
+<p>Another clear reason for the Human-in-the-Loop economy? Only humans know what it feels like to be human. I mean, it’s already hard enough for humans to agree on which movies are the best, where to go for dinner on a Tuesday night, or why we keep jumping into silly wars that ultimately benefit no one. People talk about aligning AI. Pfft. Have you tried aligning humans? If we can’t even pin down what we want, it’s no wonder AI misses the mark, and no wonder we find AI slop so abhorrent, so painfully obvious, so... indigestible. We can barely agree with each other and now we want to teach a computer. That said, it gives us a definite (albeit imperfect) advantage. So much of what we work towards is about pleasing or providing for other humans. We design things to be comfortable, to be understandable, to be entertaining, to be enjoyable, to be <em>human</em>. AI can’t replicate these things yet. People who say humans will be entirely out of work are missing the point: so long as we care about what we’re consuming, and so long as AI can’t perfectly replicate us (which may well change - I’m only speaking in the moment), we will continue to work. That’s the next ten years, as best I can tell. Beyond that, all bets are off.</p>
+<h3>The End of Work</h3>
+<p>Francis Fukuyama wrote “The End of History?” in 1989 and simultaneously received praise and derision for it.<sup class="fn-ref"><a href="#fn-3" id="fnref-3" role="doc-noteref" aria-label="Footnote 3">3</a></sup> In retrospect, it may seem a silly thesis, although I rather enjoyed the read. Still, it raises a question: is the replacement of the human worker as we know it bound to happen? Maybe. At the current pace of apparently exponential growth in AI capabilities, there’s only one thing that’s certain: we can’t rule out the possibility. If we can’t rule it out, then we have to take it quite seriously, because the risks of not doing so are too large to fathom. In this respect, the future seems quite tenuous. Advancements are coming far too quickly for the average person to keep up. Anyone who still thinks of AI as a chatbot may as well be stuck in the Stone Age. But a serious discussion requires people to be informed, if not about the architectures and specific technologies, at least about the capabilities.</p>
+<p>There are dark scenarios. Everyone worries about the Terminator outcome, which is terrifying, to be sure. But what about a world where people stop learning because AI can do everything for them? What about a world where we wither away, not because the AI got good at eliminating us, but because we got too comfortable, too lazy? Other scenarios exist. AI-augmented humans. Interplanetary travel. A prosperous and abundant society? I am overwhelmed by these thoughts and prefer to focus on the present. Yet I can’t stop pondering them. We stand at a true inflection point. The atom bomb gave us the ability to erase ourselves, although perhaps we have always had that ability. We are now considering the possibility of replacing ourselves. That is a much scarier possibility, indeed.</p>
+<section class="footnotes" role="doc-endnotes" aria-label="Footnotes"><ol>
+<li id="fn-1"><p>Art doesn’t work that way. A poem that says all the right things in all the wrong ways is still a bad poem. Engineers will tell you clean code matters too, and they’re right. But it matters far less than whether the thing runs. <a href="#fnref-1" class="fn-back" role="doc-backlink" aria-label="Back to reference 1">&#8617;&#xFE0E;</a></p></li>
+<li id="fn-2"><p>Similarly but not equivalently, the law may be hesitant to grant AI the right to be legally accountable. In either case, humans are left on the hook. <a href="#fnref-2" class="fn-back" role="doc-backlink" aria-label="Back to reference 2">&#8617;&#xFE0E;</a></p></li>
+<li id="fn-3"><p>The basic argument: after the fall of the USSR, the US, capitalism, and democracy had prevailed as the dominant form of societal organization, once and for all. Except, not so much. <a href="#fnref-3" class="fn-back" role="doc-backlink" aria-label="Back to reference 3">&#8617;&#xFE0E;</a></p></li>
+</ol></section></article></main><aside class="side" aria-label="Essays"><div class="side-in"><h2>Essays</h2>
+<ul class="side-list">
+<li class="current"><a href="../essays/3-on-the-future-of-work.html" aria-current="page"><span class="t">3. On the Future of Work</span><span class="quiet">December 10, 2026 &middot; There’s no denying that AI outclasses us on an increasing number of things.</span></a></li>
+<li><a href="../essays/2-on-the-nature-of-work.html"><span class="t">2. On the Nature of Work</span><span class="quiet">November 22, 2026 &middot; In the first essay, I argued for work as an interplay between generation and validation.</span></a></li>
+<li><a href="../essays/1-on-the-definition-of-work.html"><span class="t">1. On the Definition of Work</span><span class="quiet">November 20, 2026 &middot; With that throat clearing out of the way, I have to admit that I struggled to find a good place to start.</span></a></li>
+<li><a href="../essays/0-preface.html"><span class="t">0. Preface</span><span class="quiet">November 20, 2026 &middot; We find ourselves at an unbelievable moment in time.</span></a></li>
+</ul></div></aside></div></div>
+<footer><div class="wrap"><span>CoCheck is a preview release.</span><span><a href="https://github.com/cocheck-ai/cocheck#readme">README on GitHub</a></span></div></footer>
+<script>(function(){var a=document.getElementById("rel");if(a&&window.fetch){var c=window.AbortController?new AbortController():null,t=setTimeout(function(){if(c)c.abort()},3000);fetch("https://registry.npmjs.org/cocheck/latest",{signal:c?c.signal:undefined}).then(function(r){return r.ok?r.json():null}).then(function(j){clearTimeout(t);if(j&&typeof j.version==="string"&&/^[0-9A-Za-z.+-]{1,40}$/.test(j.version))a.textContent="CoCheck "+j.version+" is out"}).catch(function(){})}
+document.querySelectorAll("[data-copy]").forEach(function(box){var code=box.querySelector("code"),b=document.createElement("button");b.type="button";b.className="copy";b.textContent="Copy";b.setAttribute("aria-label","Copy command");b.onclick=function(){var txt=code.textContent.replace(/^#.*\n?/gm,"").trim(),ok=function(){b.textContent="Copied";b.classList.add("done");setTimeout(function(){b.textContent="Copy";b.classList.remove("done")},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,function(){})}else{var r=document.createRange();r.selectNodeContents(code);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(e){}}};box.appendChild(b)})})();</script>
+</body>
+</html>

@@ -93,7 +93,11 @@ pre code{background:none;padding:0}
 .band{padding-bottom:var(--s6)}
 .band h2{margin-bottom:var(--s3)}
 .hero>*:last-child,.band>*:last-child{margin-bottom:0}
+/* reel */
+.reel{margin:0 0 var(--s4)}
+.reel video{display:block;width:100%;height:auto;border:1px solid var(--hairline);border-radius:var(--r);box-shadow:var(--shadow-1);background:var(--surface)}
 /* install */
+.cmd .cm{color:var(--ink-3);white-space:pre-wrap;overflow-wrap:anywhere}
 .install{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:0 0 var(--s4)}
 .cmd{position:relative;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r);box-shadow:var(--shadow-1);padding:var(--s2);min-width:0}
 .cmd .quiet{display:block;margin-bottom:var(--s1)}
@@ -104,29 +108,6 @@ pre code{background:none;padding:0}
 .copy{position:absolute;right:var(--s1);top:var(--s1);font:500 var(--fs-sm)/1 var(--font);color:var(--ink);background:var(--canvas);border:1px solid var(--hairline);border-radius:var(--r-sm);padding:8px 12px;cursor:pointer}
 .copy:hover{background:var(--well)}
 .copy.done{color:var(--pass)}
-/* illustration: the review page's change card */
-.demo{margin:0;background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow-pop);overflow:hidden;font-size:var(--fs-sm);line-height:1.5}
-.demo .top{display:flex;align-items:center;gap:var(--s2);padding:var(--s2);border-bottom:1px solid var(--hairline);background:var(--canvas)}
-.demo .top .quiet{margin-left:auto;white-space:nowrap}
-.action{display:flex;align-items:center;gap:var(--s2);padding:var(--s2);border-bottom:1px solid var(--hairline)}
-.chip{flex:none;width:24px;height:24px;border-radius:50%;background:var(--after);color:#16181d;font-size:var(--fs-sm);font-weight:600;line-height:24px;text-align:center}
-.action .what b{font-weight:600}
-.action .what span{display:block;color:var(--ink-2)}
-.panes{display:grid;grid-template-columns:1fr 1fr}
-.pane{padding:var(--s2) var(--s3);min-width:0}
-.pane+.pane{border-left:1px solid var(--hairline)}
-.pane h4{margin:0 0 var(--s1);font-size:var(--fs-sm);display:flex;align-items:center;gap:var(--s1)}
-.pane h4 i{width:8px;height:8px;border-radius:50%;display:inline-block}
-.pane.b{background:var(--before-tint)}.pane.b h4{color:var(--before)}.pane.b h4 i{background:var(--before)}
-.pane.a{background:var(--after-tint)}.pane.a h4{color:var(--after)}.pane.a h4 i{background:var(--after)}
-.pane p{font-family:var(--serif);font-size:var(--fs-md);line-height:1.6;margin:0 0 var(--s1)}
-.pane p:last-child{margin:0}
-.pane .chg{border-radius:var(--r-sm);padding:1px 4px;box-shadow:0 0 0 1.5px currentColor inset}
-.pane.b .chg{color:var(--before);background:var(--before-wash)}
-.pane.a .chg{color:var(--after);background:var(--after-wash)}
-.pane .chg span{color:var(--ink)}
-.demo .foot{padding:var(--s1) var(--s2);border-top:1px solid var(--hairline);color:var(--ink-2);display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap}
-.cap{margin:var(--s1) 0 0;text-align:center;font-size:var(--fs-sm);color:var(--ink-3)}
 /* how it works */
 .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4);counter-reset:s}
 .steps li{position:relative;padding-top:var(--s3);border-top:2px solid var(--hairline);counter-increment:s}
@@ -185,8 +166,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 @media (max-width:640px){
   .wrap{padding:0 var(--s2)}
   .install{grid-template-columns:minmax(0,1fr)}
-  .panes{grid-template-columns:1fr}.pane+.pane{border-left:0;border-top:1px solid var(--hairline)}
-  .demo .top .quiet{display:none}
   .brand .wm{height:28px}
   article h1{font-size:36px}
 }
@@ -216,12 +195,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:
 <li id="fn-3"><p>This all assumes they don’t become conscious, at which point refreshing the session might be more akin to killing them. That’s far outside the realm of this discussion. <a href="#fnref-3" class="fn-back" role="doc-backlink" aria-label="Back to reference 3">&#8617;&#xFE0E;</a></p></li>
 </ol></section></article></main><aside class="side" aria-label="Essays"><div class="side-in"><h2>Essays</h2>
 <ul class="side-list">
+<li><a href="../essays/3-on-the-future-of-work.html"><span class="t">3. On the Future of Work</span><span class="quiet">December 10, 2026 &middot; There’s no denying that AI outclasses us on an increasing number of things.</span></a></li>
 <li class="current"><a href="../essays/2-on-the-nature-of-work.html" aria-current="page"><span class="t">2. On the Nature of Work</span><span class="quiet">November 22, 2026 &middot; In the first essay, I argued for work as an interplay between generation and validation.</span></a></li>
 <li><a href="../essays/1-on-the-definition-of-work.html"><span class="t">1. On the Definition of Work</span><span class="quiet">November 20, 2026 &middot; With that throat clearing out of the way, I have to admit that I struggled to find a good place to start.</span></a></li>
 <li><a href="../essays/0-preface.html"><span class="t">0. Preface</span><span class="quiet">November 20, 2026 &middot; We find ourselves at an unbelievable moment in time.</span></a></li>
 </ul></div></aside></div></div>
 <footer><div class="wrap"><span>CoCheck is a preview release.</span><span><a href="https://github.com/cocheck-ai/cocheck#readme">README on GitHub</a></span></div></footer>
 <script>(function(){var a=document.getElementById("rel");if(a&&window.fetch){var c=window.AbortController?new AbortController():null,t=setTimeout(function(){if(c)c.abort()},3000);fetch("https://registry.npmjs.org/cocheck/latest",{signal:c?c.signal:undefined}).then(function(r){return r.ok?r.json():null}).then(function(j){clearTimeout(t);if(j&&typeof j.version==="string"&&/^[0-9A-Za-z.+-]{1,40}$/.test(j.version))a.textContent="CoCheck "+j.version+" is out"}).catch(function(){})}
-document.querySelectorAll("[data-copy]").forEach(function(box){var code=box.querySelector("code"),b=document.createElement("button");b.type="button";b.className="copy";b.textContent="Copy";b.setAttribute("aria-label","Copy command");b.onclick=function(){var txt=code.textContent,ok=function(){b.textContent="Copied";b.classList.add("done");setTimeout(function(){b.textContent="Copy";b.classList.remove("done")},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,function(){})}else{var r=document.createRange();r.selectNodeContents(code);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(e){}}};box.appendChild(b)})})();</script>
+document.querySelectorAll("[data-copy]").forEach(function(box){var code=box.querySelector("code"),b=document.createElement("button");b.type="button";b.className="copy";b.textContent="Copy";b.setAttribute("aria-label","Copy command");b.onclick=function(){var txt=code.textContent.replace(/^#.*\n?/gm,"").trim(),ok=function(){b.textContent="Copied";b.classList.add("done");setTimeout(function(){b.textContent="Copy";b.classList.remove("done")},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,function(){})}else{var r=document.createRange();r.selectNodeContents(code);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(e){}}};box.appendChild(b)})})();</script>
 </body>
 </html>
