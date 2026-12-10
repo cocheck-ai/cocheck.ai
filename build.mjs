@@ -218,6 +218,9 @@ pre code{background:none;padding:0}
 .band{padding-bottom:var(--s6)}
 .band h2{margin-bottom:var(--s3)}
 .hero>*:last-child,.band>*:last-child{margin-bottom:0}
+/* reel */
+.reel{margin:0 0 var(--s4)}
+.reel video{display:block;width:100%;height:auto;border:1px solid var(--hairline);border-radius:var(--r);box-shadow:var(--shadow-1);background:var(--surface)}
 /* install */
 .install{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:0 0 var(--s4)}
 .cmd{position:relative;background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r);box-shadow:var(--shadow-1);padding:var(--s2);min-width:0}
@@ -370,6 +373,7 @@ const essayItems = (list) => list.map((e) => `<li><a href="${e.href}">${esc(e.la
 const homeBody = () => `<section class="hero">
 <h1>Keeping You in the Driver's Seat</h1>
 <p class="lede">CoCheck shows what AI agents changed in your files, step by step.</p>
+<figure class="reel"><video controls playsinline preload="none" width="1920" height="1080" poster="assets/cocheck-reel-poster.jpg" aria-label="CoCheck in 77 seconds"><source src="assets/cocheck-reel.mp4" type="video/mp4"></video></figure>
 <div class="install">
 <div class="cmd" data-copy><span class="quiet">On a Mac</span><code>brew install cocheck-ai/tap/cocheck
 cocheck install --home ~/CoCheckData</code></div>
