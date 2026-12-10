@@ -356,7 +356,7 @@ cocheck install --home ~/CoCheckData</code></div>
 <div class="cmd" data-copy><span class="quiet">On a Mac or Windows</span><code>npm install -g cocheck
 cocheck install --home ~/CoCheckData
 <span class="cm"># Windows PowerShell: use this instead
-# cocheck install --home "$env:USERPROFILE\\CoCheckData" --for claude</span></code></div>
+# cocheck install --home "$env:USERPROFILE\\CoCheckData"</span></code></div>
 </div>
 <div class="install-notes">
 <p><a href="${INSTALL_DOC}">Full install guide</a> &middot; <a href="${REPO}#readme">README on GitHub</a></p>
